@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+sentence-transformers
+chromadb
+pydantic
+loguru
+PyPDF2
+pdfminer.six
+tiktoken
+httpx
+aiofiles
+python-dotenv
+slowapi
+prometheus_client
+pytest
